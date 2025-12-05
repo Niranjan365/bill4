@@ -1,0 +1,20 @@
+script.js
+const form = document.getElementById('bill-form');
+const table = document.querySelector('#bill-table tbody');
+const totalEl = document.getElementById('total');
+let total = 0;
+
+form.addEventListener('submit', function (e) {
+  e.preventDefault();
+  const item = document.getElementById('item').value;
+  const qty = parseInt(document.getElementById('qty').value);
+  const price = parseFloat(document.getElementById('price').value);
+  const itemTotal = qty * price;
+
+  const row = table.insertRow();
+  row.innerHTML = `<td>${item}</td><td>${qty}</td><td>₹${price}</td><td>₹${itemTotal}</td>`;
+
+  total += itemTotal;
+  totalEl.textContent = total.toFixed(2);
+  form.reset();
+});

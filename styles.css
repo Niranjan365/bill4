@@ -1,0 +1,142 @@
+/* General Styles */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.container {
+    width: 99%;
+    margin: 0 auto;
+}
+
+h1, h2, h3 {
+    color: #0a0a0a;
+}
+
+/* Header */
+.header {
+    background: #948080;
+    color: #0c0c0c;
+    padding: 10px 0;
+}
+
+.header h1 {
+    margin: 0;
+    text-align: center;
+}
+
+.header nav ul {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+}
+
+.header nav ul li {
+    display: inline;
+    margin: 0 10px;
+}
+
+.header nav ul li a {
+    color: #b4b8b6;
+    text-decoration: none;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    background: #f4f4f4;
+    padding: 50px 0;
+}
+
+.hero h2 {
+    margin: 0;
+}
+
+.hero .btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #333;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Products Section */
+.products {
+    padding: 20px 0;
+    background: #fafafa;
+    text-align: center;
+}
+
+.products .product-list {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.products .product {
+    border: 1px solid #ddd;
+    padding: 10px;
+    width: 200px;
+    background: #fff;
+    border-radius: 5px;
+}
+
+.products .product img {
+    width: 100%;
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 10px;
+}
+
+.products .product h3 {
+    margin: 10px 0 5px;
+}
+
+.products .product p {
+    color: #555;
+}
+
+/* Contact Section */
+.contact {
+    padding: 20px 0;
+    background: #f4f4f4;
+    text-align: center;
+}
+
+.contact form {
+    max-width: 400px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.contact label {
+    display: block;
+    margin: 10px 0 5px;
+}
+
+.contact input, .contact textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.contact .btn {
+    background: #333;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* Footer */
+.footer {
+    background: #333;
+    color: #fff;
+    text-align: right;
+    padding: 10px 0;
+}
